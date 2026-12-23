@@ -1,0 +1,14 @@
+README.md
+  h_a67bbb46ec681c 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "760db3573c8c00ce26b85d2cafb6eddc4391eaf5",
+  "prompts": {},
+  "humans": {
+    "h_a67bbb46ec681c": {
+      "author": "Oscar Lacueva <oscar.lacueva@glovoapp.com>"
+    }
+  }
+}
